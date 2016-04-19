@@ -1,5 +1,5 @@
      // pousser code sur heroku
-     $ git push heroic master
+     $ git push heroku master
      // lancer application
      $ heroku ps:scale web=1
      // open the site
